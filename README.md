@@ -10,5 +10,5 @@ creados a mano y con IA.
 
 [Web del grupo](https://repositorios-e-ia.github.io)
 
-Materiales publicados con licencia
+Materiales publicados con licencia:
 [Creative Commons BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es).
