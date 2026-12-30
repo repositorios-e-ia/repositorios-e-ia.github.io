@@ -32,10 +32,13 @@ Nuestro trabajo estará dividido en tres bloques y una reflexión final,  que se
 
 ## Materiales
 
-Pincha en la imagen para abrir la presentación en otra pestaña, o en el título para ver el resumen y los resultados de la sesión. 
-Bloque 1 · Repositorios REA y GitHub 
-Sesión 1 · Qué es un REA 
-Portada de la presentación de la sesión 1{: width="200"}{:target="_blank" rel="noopener"} 
+Pincha en la imagen para abrir la presentación en otra pestaña, o en el título para ver el resumen y los resultados de la sesión.
+
+### Bloque 1 · Repositorios REA y GitHub
+
+**[Sesión 1 · Qué es un REA](bloque-01/sesiones/sesion-01.html)**
+
+[![Portada de la presentación de la sesión 1](/bloque-01/imagenes/sesion-01-miniatura.png){: width="200"}](/bloque-01/materiales/sesion-01-presentacion.pdf){:target="_blank" rel="noopener"}
 
 
 ---
