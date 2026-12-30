@@ -35,7 +35,7 @@ Nuestro trabajo estará dividido en tres bloques y una reflexión final,  que se
 Pincha en la imagen para abrir la presentación en otra pestaña, o en el título para ver el resumen y los resultados de la sesión. 
 Bloque 1 · Repositorios REA y GitHub 
 Sesión 1 · Qué es un REA 
-Portada de la presentación de la sesión 1{: width=“200”}{:target=“_blank” rel=“noopener”} 
+Portada de la presentación de la sesión 1{: width="200"}{:target="_blank" rel="noopener"} 
 
 
 ---
