@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Sesión 1 · Qué es un REA
+title: Sesión 1 · ¿Qué es un REA?
 ---
 
 [← Volver a la portada](/)
@@ -11,7 +11,7 @@ Bloque 1: Repositorios REA y GitHub
 
 ## Qué hicimos
 
-Presentamos el proyecto, el calendario y las normas del grupo, y cómo se usará Google Classroom. Después trabajamos por ciclos: cada ciclo buscó repositorios educativos en internet (REA), anotó los que encontró y, con una puesta en común, el grupo definió qué es un REA y qué significa que un recurso sea «abierto». Repasamos las licencias Creative Commons y cada ciclo eligió un recurso y le aplicó una rúbrica común con seis criterios: tipo, licencia, documentación, actualización, posibilidad de modificación y utilidad para el aula.
+Presentamos el proyecto, el calendario y las normas del grupo, y cómo se usará Google Classroom. Después trabajamos por ciclos: cada ciclo buscó repositorios educativos en internet (REA), anotó los que encontró y, con una puesta en común, el grupo definió qué es un REA y qué significa que un recurso sea "abierto". Repasamos las licencias Creative Commons y cada ciclo eligió un recurso y le aplicó una rúbrica común con seis criterios: tipo, licencia, documentación, actualización, posibilidad de modificación y utilidad para el aula.
 
 ## Presentación
 
