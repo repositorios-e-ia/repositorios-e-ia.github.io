@@ -5,7 +5,7 @@ title: Sesión 1 · ¿Qué es un REA?
 
 [← Volver a la portada](/)
 
-# Sesión 1 · Qué es un REA
+# Sesión 1 · Qué es un REA.
 
 Bloque 1: Repositorios REA y GitHub.
 
