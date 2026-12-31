@@ -40,7 +40,9 @@ Pincha en la imagen para abrir la presentación en otra pestaña, o en el títul
 
 [![Portada de la presentación de la sesión 1](/bloque-01/imagenes/sesion-01-miniatura.png){: width="200"}](/bloque-01/materiales/sesion-01-presentacion.pdf){:target="_blank" rel="noopener"}
 
+**[Sesión 2 · GitHub frente a los REA](bloque-01/sesiones/sesion-02.html)**
 
+[![Portada de la presentación de la sesión 2](/bloque-01/imagenes/sesion-02-miniatura.png){: width="200"}](/bloque-01/materiales/sesion-02-presentacion.pdf){:target="_blank" rel="noopener"}
 ---
 
 
